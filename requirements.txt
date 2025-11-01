@@ -31,7 +31,7 @@ pydantic-settings==2.1.0
 
 # Logging
 loguru==0.7.2
-tqdm==4.66.1
+tqdm==4.66.3
 
 # AI API (OpenRouter) - uses aiohttp (already included above)
 
