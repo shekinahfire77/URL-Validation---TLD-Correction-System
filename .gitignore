@@ -1,0 +1,114 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+*.env
+
+# Output data (keep structure, ignore results)
+data/output/*.csv
+data/output/*.json
+!data/output/.gitkeep
+
+# Debug files (if any remain)
+debug_output*.txt
+debug_*.py
+
+# Keep tests/ directory
+tests/
+!tests/test_*.py
+!tests/__init__.py
+
+# Exclude root-level test scripts (shouldn't exist anymore, but just in case)
+test_ai*.py
+test_cloudflare*.py
+test_http*.py
+test_searxng*.py
+test_single*.py
+test_summary*.py
+test_syntax*.py
+simple_test.py
+simple_ai_test.py
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Python type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Cloudflare Workers
+cloudflare-workers/*/node_modules/
+cloudflare-workers/*/.wrangler/
+
+# Large data files - exclude URLs folder (contains large CSV files)
+URLs/
+
+# Generated cache files (these are created at runtime)
+data/tlds_cache.json
+data/tld_learning.json
+
+# Utility scripts (keep these as they may be useful)
+# Uncomment to exclude if desired:
+# analyze_results.py
+# check_free_models.py
+# check_models.py
+# convert_csv.py
+# dashboard.py
+# run_test.bat
+# run_tests.py
+

@@ -1,0 +1,8 @@
+{
+  "common": [".com", ".net", ".org", ".io", ".co"],
+  "extended": [".us", ".uk", ".ai", ".dev", ".app", ".tech", ".online", ".store", ".info", ".biz"],
+  "country": [".ca", ".au", ".de", ".fr", ".it", ".es", ".nl", ".se", ".no", ".br", ".mx", ".ar"],
+  "business": [".biz", ".pro", ".name", ".jobs", ".mobi", ".tel", ".travel", ".cat", ".coop"],
+  "education": [".edu", ".ac.uk", ".edu.au", ".uni.edu", ".schule", ".education"],
+  "government": [".gov", ".gov.uk", ".gov.au", ".gov.ca", ".gob.mx", ".admin"]
+}
