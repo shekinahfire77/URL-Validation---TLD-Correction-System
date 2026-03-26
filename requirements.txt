@@ -36,7 +36,7 @@ tqdm==4.66.1
 # AI API (OpenRouter) - uses aiohttp (already included above)
 
 # Web Dashboard
-streamlit==1.28.0
+streamlit==1.54.0
 plotly==5.17.0
 
 # HTTP Proxies
